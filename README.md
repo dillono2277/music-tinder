@@ -1,4 +1,4 @@
-# Music Tinder
+# Music Tinder.
 
 A small Python app for exploring artists and discovering related music through
 the public Deezer API.
