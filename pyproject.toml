@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-tinder"
+version = "0.1.0"
+description = "Explore artists and discover related music with Deezer."
+requires-python = ">=3.9"
+dependencies = ["requests>=2.31,<3"]
+
+[project.scripts]
+music-tinder = "music_tinder.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["music_tinder*"]
