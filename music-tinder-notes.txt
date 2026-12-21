@@ -1,0 +1,4 @@
+- music player is working pretty good (make a loop, instant start)
+- algorithm is looking pretty good, first queue is pretty bad which is expected
+- preferences screen is okay, make preset artists aswell as the seach func
+- also transition from react to react native so it can be an app

@@ -1,4 +1,27 @@
-# Music Tinder backend
+# Music Tinder
+
+## React frontend
+
+Start FastAPI from the repository root in PowerShell.
+
+```powershell
+.\.venv\Scripts\python -m uvicorn backend.main:app
+```
+
+In a second terminal, run the frontend and open the local URL Vite prints.
+
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
+
+Vite forwards `/api` requests to FastAPI on port 8000. Search for artists or
+pick genres, then choose **Get recommendations**. Use the audio controls
+to play a Deezer preview. Refreshing returns to the preference form.
+Submitting it starts a new session and clears the shared queue and history.
+
+## Backend
 
 FastAPI prototype for one local listener. Preferences, queued tracks, artist
 weights and swipe history live in one Python process. Run one worker. Restarting
